@@ -12,6 +12,7 @@ project(
 # Set the C++ standard to C++20
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
+list(APPEND CMAKE_PREFIX_PATH "D:/NASM")
 
 set(
     CMAKE_RUNTIME_OUTPUT_DIRECTORY
@@ -38,6 +39,10 @@ elseif(UNIX)
         INSTALL_RPATH "$ORIGIN"
         BUILD_WITH_INSTALL_RPATH TRUE
     )
+endif()
+
+if(WIN32)
+    set(MATH_LIBRARY "" CACHE STRING "" FORCE)
 endif()
 
 # Specify that we want to build SDL_TTF's dependencies
