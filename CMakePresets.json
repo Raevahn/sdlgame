@@ -1,0 +1,12 @@
+{
+    "version": 3,
+    "configurePresets": [{
+        "name": "default",
+        "binaryDir": "build",
+        "generator": "Visual Studio 17 2022"
+    }],
+    "buildPresets": [{
+        "name": "default",
+        "configurePreset": "default"
+    }]
+}
